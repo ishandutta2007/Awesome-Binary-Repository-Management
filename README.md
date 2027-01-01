@@ -1,50 +1,44 @@
-# Awesome-Binary-Repository-Management
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Binary Repository Management — Universal Artifact Registries, Private Package Managers & Software Supply-Chain Governance" width="100%"/>
+</p>
 
-## Top Binary Repository Management Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 📦 Awesome Binary Repository Management
 
+## 🚀 Top Binary Repository Management & Artifact Registry Ecosystem
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Universal Binary Repository Managers, Private Package Registries (Maven, npm, PyPI, NuGet, Go, Cargo, RPM/DEB), OCI Container Registries & Supply-Chain Governance*  
-
+**Curated List of SaaS Artifact Registries & Open-Source Package Repository Managers**  
+*Focused on Universal Binary Repository Managers, Private Package Registries (Maven, npm, PyPI, NuGet, Go, Cargo, RPM/DEB), OCI Container Registries, SBOM & Software Supply-Chain Security*  
 **Last updated: January 2027**
 
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Binary Repository Management** and **CI/CD artifact storage**. These tools store, version, proxy, and distribute compiled binaries, language packages (Maven, npm, PyPI, NuGet, Go, Cargo, RubyGems, Composer), OS packages (RPM, DEB), Helm charts, and OCI container images—acting as the single source of truth between CI/CD build pipelines and production deployments.
 
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Binary Repository Management**. These tools store, version, proxy, and distribute compiled binaries, language packages (Maven, npm, PyPI, NuGet, Go, Cargo, RubyGems, Composer), OS packages (RPM, DEB), Helm charts, and OCI container images—acting as the single source of truth between CI/CD build pipelines and production deployments.
-
-
-
-**Examples** include JFrog Binary Manager (Artifactory), Sonatype Nexus, Cloudsmith, ProGet, AWS CodeArtifact, Azure Artifacts, GitHub Packages, GitLab Package Registry, Harbor, and Gemfury (the category leaders). 
-
-
+**Examples** include JFrog Binary Manager (Artifactory), Sonatype Nexus, Cloudsmith, ProGet, AWS CodeArtifact, Azure Artifacts, GitHub Packages, GitLab Package Registry, Harbor, and Gemfury (the category leaders).
 
 **Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, universal multi-format binary managers, lightweight language-specific registries, OCI artifact servers, and Git-forge integrated package hosts — ideal for DevOps engineers, release managers, platform architects, and build engineers.
 
+> 💡 **Contributions welcome!** Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
+## 📑 Table of Contents
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Artifact Registries](#️-saas--hosted-artifact-registries)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global **DevOps & Binary Artifact Management** market is estimated at **$12B–$15B+** (part of the broader DevSecOps & CI/CD tooling ecosystem) and is growing rapidly as organizations standardize software supply-chain security. The market is **moderately fragmented**: hyperscalers (AWS, Azure, Google Cloud) and Git forges (GitHub, GitLab) bundle basic registries for convenience, while specialized enterprise leaders (JFrog, Sonatype) and cloud-native challengers (Cloudsmith) compete on universal format support, edge distribution, and vulnerability governance.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Artifact Registries
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -61,7 +55,7 @@ The global **DevOps & Binary Artifact Management** market is estimated at **$12B
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Gitea (Built-in Package Registry)](https://github.com/go-gitea/gitea)** [![GitHub stars](https://img.shields.io/github/stars/go-gitea/gitea?style=social&color=white)](https://github.com/go-gitea/gitea/stargazers)  
   Lightweight self-hosted DevOps platform including a native multi-format binary package registry supporting 20+ formats (npm, PyPI, Maven, NuGet, Cargo, Go, Helm, OCI, Debian, RPM).
@@ -117,7 +111,7 @@ The global **DevOps & Binary Artifact Management** market is estimated at **$12B
 - **[Apache Archiva](https://github.com/apache/archiva)** [![GitHub stars](https://img.shields.io/github/stars/apache/archiva?style=social&color=white)](https://github.com/apache/archiva/stargazers)  
   Extensible open-source build artifact repository manager for Maven and JVM builds offering proxy caching, artifact search, and security auditing.
 
-### Additional Strong Open-Source Options
+### 🧩 Additional Strong Open-Source Options
 
 - **[MinIO](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers) for high-performance S3-compatible object storage serving as the durable, WORM-capable blob backend for Nexus, Harbor, and Pulp.
 - **[Dependency-Track (OWASP)](https://github.com/DependencyTrack/dependency-track)** [![GitHub stars](https://img.shields.io/github/stars/DependencyTrack/dependency-track?style=social&color=white)](https://github.com/DependencyTrack/dependency-track/stargazers) for continuous SBOM and component vulnerability analysis across binaries stored in your repositories.
@@ -131,7 +125,7 @@ The global **DevOps & Binary Artifact Management** market is estimated at **$12B
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -149,7 +143,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -166,5 +160,14 @@ Star the repo if you find it useful!
 
 
 **Made for DevOps engineers, release managers, platform architects, and open-source builders.**  
-
 Let's make binary artifact management faster, more reliable, and open.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Binary-Repository-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Binary-Repository-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Binary Repository Management**! If this curated list helped you evaluate artifact registries or build a self-hosted package pipeline, please **star ⭐, fork 🍴, and share** this repository with your team.
+
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007)
