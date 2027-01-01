@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global **DevOps & Binary Artifact Management** market is estimated at **$12B–$15B+** (part of the broader DevSecOps & CI/CD tooling ecosystem) and is growing rapidly as organizations standardize software supply-chain security. The market is **moderately fragmented**: hyperscalers (AWS, Azure, Google Cloud) and Git forges (GitHub, GitLab) bundle basic registries for convenience, while specialized enterprise leaders (JFrog, Sonatype) and cloud-native challengers (Cloudsmith) compete on universal format support, edge distribution, and vulnerability governance.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[JFrog Binary Manager (Artifactory)](https://jfrog.com)**  
-
-  Enterprise universal binary repository manager supporting 30+ package formats, local/remote/virtual repositories, high-availability replication, and native Xray security scanning.
-
-
-
-- **[Sonatype Nexus Repository (Pro & Cloud)](https://sonatype.com)**  
-
-  Enterprise binary and artifact repository manager providing multi-format package hosting, smart proxy caching, staging workflows, and Repository Firewall supply-chain protection.
-
-
-
-- **[Cloudsmith](https://cloudsmith.com)**  
-
-  Cloud-native, multi-tenant universal artifact management platform featuring global edge CDN distribution, fine-grained entitlement tokens, provenance checks, and 28+ package formats.
-
-
-
-- **[Inedo ProGet](https://inedo.com)**  
-
-  Universal package manager and private binary repository supporting NuGet, npm, Docker, PyPI, Maven, Cargo, and Debian/RPM feeds with built-in license and vulnerability gating.
-
-
-
-- **[AWS CodeArtifact](https://amazon.com)**  
-
-  Fully managed AWS artifact repository service for securely storing, publishing, and sharing software packages across Maven, Gradle, npm, Yarn, PyPI, NuGet, Swift, and Cargo.
-
-
-
-- **[Azure Artifacts](https://microsoft.com)**  
-
-  Cloud-hosted package management extension for Azure DevOps supporting private and upstream feeds for NuGet, npm, Python, Maven, Cargo, and Universal Packages.
-
-
-
-- **[GitHub Packages](https://github.com)**  
-
-  Software package hosting service integrated directly with GitHub repositories and Actions supporting Containers (GHCR), npm, Maven, NuGet, RubyGems, and Gradle.
-
-
-
-- **[GitLab Package Registry](https://gitlab.com)**  
-
-  Built-in binary and container registry within GitLab CI/CD supporting Maven, npm, PyPI, NuGet, Go, Composer, Terraform modules, Helm, and Generic packages.
-
-
-
-- **[Gemfury](https://gemfury.com)**  
-
-  Hosted private package repository service simplifying deployment and sharing of private Python, Ruby, Node.js, Java, Go, PHP, and OS packages via standard CLI tools.
-
-
-
-- **[Google Cloud Artifact Registry](https://google.com)**  
-
-  Managed universal repository service on Google Cloud supporting Docker/OCI images, Maven, npm, Python, Go, APT, Yum, and Kubeflow pipelines with IAM governance.
+| Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Azure Artifacts](https://azure.microsoft.com/en-us/products/devops/artifacts)** | Cloud-hosted package management extension for Azure DevOps supporting private and upstream feeds for NuGet, npm, Python, Maven, Cargo, and Universal Packages. | `$2/GB/mo` (after free tier) | `2 GiB` storage free per organization | `$245B+` rev (Microsoft) |
+| **[AWS CodeArtifact](https://aws.amazon.com/codeartifact/)** | Fully managed AWS artifact repository service for securely storing, publishing, and sharing software packages across Maven, Gradle, npm, Yarn, PyPI, NuGet, Swift, and Cargo. | `$0.05/GB/mo` storage + `$0.05/10k requests` | `2 GB` storage & `100,000` requests/mo free | `$107B+` ARR (AWS) |
+| **[Google Cloud Artifact Registry](https://cloud.google.com/artifact-registry)** | Managed universal repository service on Google Cloud supporting Docker/OCI images, Maven, npm, Python, Go, APT, Yum, and Kubeflow pipelines with IAM governance. | `$0.10/GB/mo` storage | `0.5 GB` storage/mo free | `$40B+` ARR (Google Cloud) |
+| **[GitHub Packages](https://github.com/features/packages)** | Software package hosting service integrated directly with GitHub repositories and Actions supporting Containers (GHCR), npm, Maven, NuGet, RubyGems, and Gradle. | `$0.25/GB/mo` storage + `$0.50/GB` transfer | `500 MB` storage & `1 GB` transfer/mo free (public repos unlimited) | `$2B+` ARR (GitHub) |
+| **[GitLab Package Registry](https://docs.gitlab.com/ee/user/packages/package_registry/)** | Built-in binary and container registry within GitLab CI/CD supporting Maven, npm, PyPI, NuGet, Go, Composer, Terraform modules, Helm, and Generic packages. | `$29/user/mo` (Premium) | `5 GiB` storage & `10 GiB` transfer/mo free | `$750M+` ARR (GitLab) |
+| **[JFrog Binary Manager (Artifactory)](https://jfrog.com/artifactory/)** | Enterprise universal binary repository manager supporting 30+ package formats, local/remote/virtual repositories, high-availability replication, and native Xray security scanning. | `$150/mo` (Pro Cloud) | `2 GB` storage & `10 GB` transfer/mo free | `$420M+` ARR (JFrog) |
+| **[Sonatype Nexus Repository (Pro & Cloud)](https://www.sonatype.com/products/sonatype-nexus-repository)** | Enterprise binary and artifact repository manager providing multi-format package hosting, smart proxy caching, staging workflows, and Repository Firewall supply-chain protection. | `$120/user/yr` (Pro) | `14-day` free trial (OSS self-hosted free forever) | `$200M+` est. rev (Sonatype) |
+| **[Cloudsmith](https://cloudsmith.com/)** | Cloud-native, multi-tenant universal artifact management platform featuring global edge CDN distribution, fine-grained entitlement tokens, provenance checks, and 28+ package formats. | `$50/mo` (Core) | `500 MB` storage & `5 GB` bandwidth/mo free | `$15M+` est. rev |
+| **[Inedo ProGet](https://inedo.com/proget)** | Universal package manager and private binary repository supporting NuGet, npm, Docker, PyPI, Maven, Cargo, and Debian/RPM feeds with built-in license and vulnerability gating. | `$1,895/yr` (~`$158/mo` Basic) | Free edition for `1 user / 1 feed` (`30-day` Pro trial) | `$10M+` est. rev |
+| **[Gemfury](https://gemfury.com/)** | Hosted private package repository service simplifying deployment and sharing of private Python, Ruby, Node.js, Java, Go, PHP, and OS packages via standard CLI tools. | `$49/mo` (Startup) | Free forever for public packages (`14-day` private trial) | `$5M+` est. rev |
 
 
 
