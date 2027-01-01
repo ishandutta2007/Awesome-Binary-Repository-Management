@@ -1,2 +1,133 @@
 # Awesome-Binary-Repository-Management
 
+# Top Binary Repository Management Ecosystem
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Focused on Universal Binary Repository Managers, Private Package Registries (Maven, npm, PyPI, NuGet, Go, Cargo, RPM/DEB), OCI Container Registries & Supply-Chain Governance*  
+**Last updated: January 2027**
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Binary Repository Management**. These tools store, version, proxy, and distribute compiled binaries, language packages (Maven, npm, PyPI, NuGet, Go, Cargo, RubyGems, Composer), OS packages (RPM, DEB), Helm charts, and OCI container images—acting as the single source of truth between CI/CD build pipelines and production deployments.
+
+**Examples** include JFrog Binary Manager (Artifactory), Sonatype Nexus, Cloudsmith, ProGet, AWS CodeArtifact, Azure Artifacts, GitHub Packages, GitLab Package Registry, Harbor, and Gemfury (the category leaders). 
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, universal multi-format binary managers, lightweight language-specific registries, OCI artifact servers, and Git-forge integrated package hosts — ideal for DevOps engineers, release managers, platform architects, and build engineers.
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+## Table of Contents
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+
+## SaaS/Hosted Platforms
+
+- **[JFrog Binary Manager (Artifactory)](https://jfrog.com)**  
+  Enterprise universal binary repository manager supporting 30+ package formats, local/remote/virtual repositories, high-availability replication, and native Xray security scanning.
+
+- **[Sonatype Nexus Repository (Pro & Cloud)](https://sonatype.com)**  
+  Enterprise binary and artifact repository manager providing multi-format package hosting, smart proxy caching, staging workflows, and Repository Firewall supply-chain protection.
+
+- **[Cloudsmith](https://cloudsmith.com)**  
+  Cloud-native, multi-tenant universal artifact management platform featuring global edge CDN distribution, fine-grained entitlement tokens, provenance checks, and 28+ package formats.
+
+- **[Inedo ProGet](https://inedo.com)**  
+  Universal package manager and private binary repository supporting NuGet, npm, Docker, PyPI, Maven, Cargo, and Debian/RPM feeds with built-in license and vulnerability gating.
+
+- **[AWS CodeArtifact](https://amazon.com)**  
+  Fully managed AWS artifact repository service for securely storing, publishing, and sharing software packages across Maven, Gradle, npm, Yarn, PyPI, NuGet, Swift, and Cargo.
+
+- **[Azure Artifacts](https://microsoft.com)**  
+  Cloud-hosted package management extension for Azure DevOps supporting private and upstream feeds for NuGet, npm, Python, Maven, Cargo, and Universal Packages.
+
+- **[GitHub Packages](https://github.com)**  
+  Software package hosting service integrated directly with GitHub repositories and Actions supporting Containers (GHCR), npm, Maven, NuGet, RubyGems, and Gradle.
+
+- **[GitLab Package Registry](https://gitlab.com)**  
+  Built-in binary and container registry within GitLab CI/CD supporting Maven, npm, PyPI, NuGet, Go, Composer, Terraform modules, Helm, and Generic packages.
+
+- **[Gemfury](https://gemfury.com)**  
+  Hosted private package repository service simplifying deployment and sharing of private Python, Ruby, Node.js, Java, Go, PHP, and OS packages via standard CLI tools.
+
+- **[Google Cloud Artifact Registry](https://google.com)**  
+  Managed universal repository service on Google Cloud supporting Docker/OCI images, Maven, npm, Python, Go, APT, Yum, and Kubeflow pipelines with IAM governance.
+
+## Open-Source GitHub Projects
+
+- **[Sonatype Nexus Repository OSS](https://github.com)**  
+  Widely adopted open-source universal binary repository manager supporting hosted, proxy, and group repositories for Maven, npm, PyPI, Docker, NuGet, APT, Yum, Helm, and Raw binaries.
+
+- **[Harbor](https://github.com)**  
+  CNCF graduated open-source OCI registry storing container images, Helm charts, and non-container OCI artifacts with RBAC, Trivy vulnerability scanning, and Cosign signature verification.
+
+- **[Pulp Project](https://github.com)**  
+  Scalable open-source artifact and content repository manager supporting atomic versioning, mirroring, and publishing for RPM, DEB, PyPI, Container, Ansible, Maven, and File repositories.
+
+- **[Verdaccio](https://github.com)**  
+  Lightweight, zero-config open-source private npm registry and caching proxy enabling teams to publish private Node.js packages and mirror public npmjs dependencies.
+
+- **[Reposilite](https://github.com)**  
+  Lightweight, low-footprint open-source repository manager for Maven and JVM ecosystems featuring remote repository proxying, plugin extensibility, and a modern web UI.
+
+- **[devpi](https://github.com)**  
+  Feature-rich open-source PyPI server and caching proxy supporting private Python wheel uploads, index inheritance, and automated test result attachment.
+
+- **[Athens (Go Module Proxy)](https://github.com)**  
+  Open-source Go module proxy server implementing the `GOPROXY` protocol to host private Go modules and cache public dependencies reliably.
+
+- **[CNCF Distribution (Docker Registry)](https://github.com)**  
+  Official open-source OCI Distribution specification reference server for storing and distributing container images and OCI-compliant binary artifacts.
+
+- **[Zot Registry](https://github.com)**  
+  Vendor-neutral, OCI-native open-source container and artifact registry featuring built-in GraphQL search, Cosign/Notation signature verification, and Trivy scanning.
+
+- **[Gitea (Built-in Package Registry)](https://github.com)**  
+  Lightweight self-hosted DevOps platform including a native multi-format binary package registry supporting 20+ formats (npm, PyPI, Maven, NuGet, Cargo, Go, Helm, OCI, Debian, RPM).
+
+- **[Forgejo](https://codeberg.org)**  
+  Community-driven open-source software forge featuring an integrated multi-protocol package and container registry for self-hosted CI/CD workflows.
+
+- **[Apache Archiva](https://github.com)**  
+  Extensible open-source build artifact repository manager for Maven and JVM builds offering proxy caching, artifact search, and security auditing.
+
+- **[kellnr](https://github.com)**  
+  Self-hosted open-source Rust Cargo crate registry and documentation host written in Rust with crates.io caching proxy support.
+
+- **[BaGet](https://github.com)**  
+  Lightweight, cross-platform open-source NuGet server built on .NET Core supporting symbol servers (`snupkg`), upstream NuGet.org read-through caching, and S3/Azure storage.
+
+- **[Aptly](https://github.com)**  
+  Swiss-Army-knife open-source Debian/Ubuntu repository management tool for mirroring, snapshotting, merging, and publishing signed APT binary repositories.
+
+- **[ORAS (OCI Registry As Storage)](https://github.com)**  
+  CNCF open-source CLI and SDKs for pushing, pulling, and managing arbitrary binary artifacts, SBOMs, and configurations inside standard OCI registries.
+
+### Additional Strong Open-Source Options
+
+- **[pypiserver](https://github.com)** for a minimal, zero-dependency Python package server serving private wheels and sdists over HTTP.
+- **[ChartMuseum](https://github.com)** for a standalone open-source Helm chart repository server with S3, GCS, Azure, and local filesystem backends.
+- **[GitLab Community Edition (CE)](https://gitlab.com)** for self-hosted Git and CI/CD with integrated multi-language binary and container registries.
+- **[MinIO](https://github.com)** for high-performance S3-compatible object storage serving as the durable, WORM-capable blob backend for Nexus, Harbor, and Pulp.
+- **[Dependency-Track (OWASP)](https://github.com)** for continuous SBOM and component vulnerability analysis across binaries stored in your repositories.
+
+**Frameworks for building custom systems**: Combine **Sonatype Nexus Repository OSS** or **Pulp Project** (multi-format binary hosting) with **Harbor / Zot** (OCI images & artifacts), **Verdaccio + devpi + Athens** (dedicated language registries), **MinIO** (S3 object storage backend), and **Dependency-Track** (SBOM & CVE monitoring) for an end-to-end open-source binary repository management platform.
+
+## How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+Star the repo if you find it useful!
+
+## Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Binary repository managers are critical software supply-chain infrastructure; always enforce immutable release tags, scoped publish tokens, namespace/scope isolation to prevent dependency confusion attacks, and automated vulnerability/license scanning.
+- Self-hosted open-source solutions require proper storage backups, TLS termination, and high-availability configuration.
+
+---
+
+**Made for DevOps engineers, release managers, platform architects, and open-source builders.**  
+Let's make binary artifact management faster, more reliable, and open.
